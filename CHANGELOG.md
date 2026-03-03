@@ -2,7 +2,7 @@
 
 ## 2025-10-01
 
-### [Show DST Transitions When DST is Inactive](https://github.com/sleeyax/world-time-api/pull/13)
+### [Show DST Transitions When DST is Inactive](https://github.com/OliverNyx/worldtime-api/pull/13)
 
 **When DST is NOT active** (`dst = false`):
 
